@@ -206,7 +206,9 @@ export default function PlanRequestsPage() {
                           </div>
                         </td>
                         <td>
-                          <span className="group-badge">{r.planName || "-"}</span>
+                          <span className="group-badge">
+                            {r.kind === "topup" ? "TOP UP" : r.planName || "-"}
+                          </span>
                         </td>
                         <td>
                           <span className="amount-badge">
