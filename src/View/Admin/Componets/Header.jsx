@@ -97,6 +97,11 @@ const NAV_LINKS = [
     label: "User Debit",
   },
   {
+    to: "admin/investment-topup",
+    icon: <i className="bi bi-wallet2"></i>,
+    label: "Investment Top Up",
+  },
+  {
     to: "admin/upline",
     icon: <i className="bi bi-diagram-3-fill"></i>,
     label: "Upline",

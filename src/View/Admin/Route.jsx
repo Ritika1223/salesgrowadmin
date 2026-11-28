@@ -19,6 +19,7 @@ import AdminUserControl from "./Pages/AdminUserControl";
 import AdminTeam from "./Pages/AdminTeam";
 import ProjectPdfs from "./Pages/ProjectPdfs";
 import IncomeAdjust from "./Pages/IncomeAdjust";
+import InvestmentTopup from "./Pages/InvestmentTopup";
 
 function AdminGuard({ children }) {
   if (!isAdminLoggedIn()) {
@@ -52,6 +53,7 @@ const Routes = [
       { path: "users", element: <Users /> },
       { path: "user-credit", element: <IncomeAdjust mode="credit" /> },
       { path: "user-debit", element: <IncomeAdjust mode="debit" /> },
+      { path: "investment-topup", element: <InvestmentTopup /> },
       { path: "upline", element: <AdminTeam mode="upline" /> },
       { path: "downline", element: <AdminTeam mode="downline" /> },
       { path: "bankDetail", element: <BankDetailPage /> },
