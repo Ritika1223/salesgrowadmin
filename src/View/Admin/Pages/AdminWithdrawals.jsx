@@ -141,21 +141,22 @@ export default function AdminWithdrawals({ reportOnly = false }) {
                                 <button
                                   className="approve-btn"
                                   disabled={actionLoading === row._id + "approved"}
-                                  // onClick={() => updateStatus(row._id, "approved")}
+                                  onClick={() => updateStatus(row._id, "approved")}
                                 >
                                   <i className="bi bi-check"></i>
                                 </button>
                                 <button
                                   className="decline-btn"
                                   disabled={actionLoading === row._id + "rejected"}
-                                  // onClick={() => updateStatus(row._id, "rejected")}
+                                  onClick={() => updateStatus(row._id, "rejected")}
                                 >
-<i className="bi bi-x"></i>                                </button>
+                                <i className="bi bi-x"></i>   
+                                 </button>
                               </div>
                             )}
                           </td>
                         )}
-                                                <td>{statusLabel(row.status)}</td>
+                        <td>{statusLabel(row.status)}</td>
 
                       </tr>
                     );
